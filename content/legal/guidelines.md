@@ -138,13 +138,15 @@ If you list, host or promote an event, the [Events, Safety and Assumption of Ris
 
 - **[Zero tolerance]** Fake events created to lure people to a place to rob, assault, harass, scam or film them.
 - Events that misstate what, where, when or how much they are, or that will not happen. Confirming a plan you know is off is the same as listing a fake one.
-- Naming someone as a host, or as a performer or sponsor, without their permission.
+- Naming someone as a host, performer or sponsor of an event they are not hosting, performing at or sponsoring.
 - Events at private homes without the owner's consent, or that publish an address you are not authorized to share.
 - Events that involve illegal activity, including underage drinking, drug sales, illegal gambling, unpermitted street gatherings, fights or takeovers.
 - Leaving the 21+ rating off an event or post that involves alcohol or anything else that should only reach people 21 or older.
 - Announcing giveaways, surprise appearances or meetups likely to draw more people than the place can safely hold, without arrangements with the venue and, where required, the authorities.
 - Charging for events through Hypefindr by asking for gift cards, wire transfers, cryptocurrency or similar untraceable payments.
 - Listing or promoting someone else's event, venue or brand in a way that suggests you are the official organizer when you are not.
+
+Posting about an event someone else is running is fine, as long as it's accurate and names its real host.
 
 ## 12. Honest check-ins and fair scores
 

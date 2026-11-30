@@ -4,7 +4,7 @@ Hypefindr shows you what is happening. It does not run any of it. Every event on
 
 | Hypefindr does | Hypefindr does not |
 | --- | --- |
-| Show events, posts and streams that users create | Organize, host, promote, staff, secure, insure or supervise any event |
+| Show events, posts and streams that users create, and campus events our team posts from universities' own announcements (Section 6) | Organize, host, promote, staff, secure, insure or supervise any event |
 | Remove listings and accounts that break our rules, when we learn of them | Check that events exist, are lawful, have permits, are safe or are accurately described |
 | Give you tools to report, block and hide content | Verify the identity, age or background of hosts or attendees |
 | Show signals such as attending, favorite and check-in counts, energy and atmosphere averages | Rate safety, check capacity, or guarantee anything about a crowd |
@@ -43,23 +43,29 @@ Every Hypefindr user must be 18 or older, but the real-world events people list 
 
 Users may post or stream about public happenings they did not organize, such as street festivals, parades, sports celebrations or traffic. These posts are not official listings and may be wrong. Nobody on Hypefindr is responsible for organizing them.
 
-## 6. Protests and demonstrations
+## 6. Campus events posted by our team
+
+Some events on Hypefindr are posted by our team, not by a user: events from a university's own calendar, feeds, website and announcements, which name the university as their source. A person on our team checks each one against the university's announcement before it goes up. That check covers what the announcement says, such as the name, date, time and place. It does not mean we checked that the event is safe, lawful, permitted or still happening as announced. The university or the group that announced it runs the event, and everything else in this policy applies to it as to any other event.
+
+If you organized an event we posted and something about it is wrong, or it has been moved or cancelled, email {{CONTACT_EMAIL}} with the subject "Campus event" and we will correct it or take it down. When an event has no picture of its own, we may make a simple flyer for it from its details. It says only what the announcement said.
+
+## 7. Protests and demonstrations
 
 You may share lawful protests and demonstrations. Hypefindr takes no position on any cause. Follow permit rules and police lawful orders. Participants assume the risks of attending, including arrest, injury and exposure to crowd-control measures. Using the app to plan violence, property destruction or the blocking of emergency routes is never allowed.
 
-## 7. Weather, cancellations and changes
+## 8. Weather, cancellations and changes
 
 Events may be canceled, moved or changed without the listing being updated, even after the host confirmed them. Reminders for events you are attending ("Tomorrow" and "Starting soon") are sent automatically unless the host turned them off, and they do not mean the details are still right. When a plan is called off or taken down, we tell the people who pulled up or were interested, but a message may arrive late or not at all. Check weather and official sources before you go.
 
-## 8. Tickets and payments
+## 9. Tickets and payments
 
 Hypefindr does not sell tickets or process payments for events. Any money you pay goes to the host or a third party, under their terms. We are not responsible for refunds, cancellations, fake tickets or chargebacks. Never pay by gift card, wire transfer, cryptocurrency or any other untraceable method.
 
-## 9. Venues and businesses
+## 10. Venues and businesses
 
 If your venue or business is named in an event you did not approve, or a listing falsely claims your affiliation or uses your property without permission, email {{CONTACT_EMAIL}} with the subject "Venue Request," the link to the listing, and proof of your connection to the venue. We will review it and may remove or relabel the listing. We do not remove truthful posts, photos or opinions just because they are negative. Counts, energy and atmosphere averages reflect user activity and our algorithms, not Hypefindr's opinion.
 
-## 10. If something happened at an event
+## 11. If something happened at an event
 
 1. Call 911, your local emergency number, or the police.
 2. Report the event, or the posts and live streams involved, in the app, or email {{CONTACT_EMAIL}} with the subject "Safety."
@@ -67,6 +73,6 @@ If your venue or business is named in an event you did not approve, or a listing
 
 We do not investigate crimes, and we do not give information about users to other users or their lawyers without valid legal process, such as a subpoena. See the [Law Enforcement Guidelines](/legal/law-enforcement).
 
-## 11. Assumption of risk
+## 12. Assumption of risk
 
 **BY USING HYPEFINDR TO FIND, ATTEND, HOST, PROMOTE OR STREAM ANY EVENT OR PLACE, YOU ACKNOWLEDGE THE RISKS LISTED IN SECTION 24.1 OF THE TERMS OF SERVICE, YOU VOLUNTARILY ASSUME THEM, AND YOU GIVE THE RELEASE IN SECTION 24.3 OF THE TERMS. HYPEFINDR IS NOT LIABLE FOR ANYTHING THAT HAPPENS AT ANY EVENT OR PLACE, TO THE FULLEST EXTENT THE LAW ALLOWS.**

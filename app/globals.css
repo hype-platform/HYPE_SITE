@@ -936,6 +936,20 @@ p {
   border-bottom: none;
 }
 
+/* On a phone the policy tables fit the screen: columns share the width and long words break. */
+@media (max-width: 560px) {
+  .legal table {
+    table-layout: fixed;
+    font-size: 0.82rem;
+  }
+  .legal th,
+  .legal td {
+    padding: 10px 8px;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
+
 .legal code {
   display: inline-block;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
