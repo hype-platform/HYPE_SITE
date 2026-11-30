@@ -5,7 +5,7 @@ import { CONTACT_EMAIL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "About Hypefindr, an iPhone app that shows what's happening near you right now, nearest and soonest first.",
+  description: "About Hypefindr, an app for iPhone, with Android coming soon, that shows what's happening near you right now, nearest and soonest first.",
 };
 
 export default function AboutPage() {
@@ -22,7 +22,7 @@ export default function AboutPage() {
 
       <main className="legal container">
         <p>
-          Hypefindr is an iPhone app built around one idea: the most interesting things are happening in the real
+          Hypefindr is an app for iPhone, with Android coming soon, built around one idea: the most interesting things are happening in the real
           world, right now, and you should be able to find them and go.
         </p>
         <p>

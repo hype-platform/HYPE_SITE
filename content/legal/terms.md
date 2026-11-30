@@ -8,7 +8,7 @@
 
 **1.1 Who we are.** Hypefindr is an independent project created and run by its founders from Northfield, Minnesota, United States. In these Terms, "Hypefindr," "we," "us" and "our" mean the Hypefindr project and the people who create and operate it. These Terms of Service ("Terms") are a binding contract between you and us.
 
-**1.2 The Services.** These Terms govern your use of the Hypefindr iPhone app; the website at hypefindr.net and its subdomains; the share pages at go.hyped.stream; invite and share links; and every feature, content item, communication and service we provide (together, the "Services").
+**1.2 The Services.** These Terms govern your use of the Hypefindr apps for iPhone and Android; the website at hypefindr.net and its subdomains; the share pages at go.hyped.stream; invite and share links; and every feature, content item, communication and service we provide (together, the "Services").
 
 **1.3 Documents that are part of these Terms.** The following are incorporated into these Terms by reference: the [Privacy Policy](/privacy), [Community Guidelines](/guidelines), [Live Streaming and Recording Policy](/legal/live-streaming), [Events, Safety and Assumption of Risk Policy](/legal/events-safety), [Child Safety Policy](/legal/child-safety), [Content Removal Requests](/legal/content-removal) policy, [Points, Scores and Referral Program Terms](/legal/points-and-referrals), [Enforcement, Moderation and Appeals Policy](/legal/enforcement), [Law Enforcement Guidelines](/legal/law-enforcement) and [Website and Cookie Notice](/legal/cookies). Terms we show you inside a specific feature also apply. If these Terms conflict with another of those documents, these Terms control, unless the other document expressly says it controls on that point.
 
@@ -437,9 +437,9 @@ If you downloaded the app from the Apple App Store, these terms also apply and c
 9. Questions, complaints or claims about the app go to Hypefindr at the contact details in Section 32.
 10. Apple and its subsidiaries are third-party beneficiaries of these Terms. When you accept these Terms, Apple has the right, and is deemed to have accepted the right, to enforce them against you as a third-party beneficiary.
 
-### 31. Other app stores
+### 31. Google Play and other app stores
 
-Hypefindr is currently available only for iPhone, from the Apple App Store. If we offer the app through another store, that store is not a party to these Terms, and its own terms also apply to your download and use of the app.
+Hypefindr is available for iPhone from the Apple App Store and is coming to Android through Google Play. If you get the app from Google Play or any other store, that store is not a party to these Terms and has no responsibility for the app or its content, and its own terms, such as the Google Play Terms of Service, also apply to your download and use of the app.
 
 ### 32. Contact
 

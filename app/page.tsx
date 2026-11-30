@@ -444,7 +444,7 @@ export default function Home() {
             <div className="cta-band reveal">
               <div className="cta-band__inner">
                 <h2>Get Hypefindr.</h2>
-                <p>Things are happening near you, right now. Free on iPhone, for ages 18 and over.</p>
+                <p>Things are happening near you, right now. Free on iPhone, with Android coming soon. For ages 18 and over.</p>
                 <div className="cta-band__buttons">
                   <AppStoreButton />
                   <GooglePlayButtonSoon />
