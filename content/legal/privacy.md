@@ -99,9 +99,9 @@ Location is the most sensitive data we handle and it is central to how Hypefindr
 
 | Permission | When it is used | What it is used for | How to stop it |
 | --- | --- | --- | --- |
-| While Using | Only while the app is open, and first asked when Discover, the map or posting needs it | Showing events, posts and live streams near you; placing what you post, stream or plan on the map; directions; an "Are you here?" prompt when you have been at an event that is happening for a few minutes; checking you in when you tap a check-in reminder | Set location to "Never" in iPhone Settings |
+| While Using | Only while the app is open, and first asked when Discover, the map or posting needs it | Showing events, posts and live streams near you; placing what you post, stream or plan on the map; directions; an "Are you here?" prompt when you have been at an event that is happening for a few minutes; checking you in when you tap a check-in reminder | Set location to "Never" (iPhone) or "Don't allow" (Android) in your phone's Settings |
 | Always (optional) | Asked only after you tap Attend on an event and read our explanation | Your iPhone watches the events you are attending (at most 15 at a time, from 3 hours before each starts until it ends, each a circle of about 150 meters). It tells the app only when you cross into one of those circles, and the app then checks you in, even if it is closed, and sends you a notification | Turn off Profile → Settings → Auto check-in, or set location to "While Using" or "Never" in iPhone Settings |
-| Precise Location turned off | If you have turned off Precise Location for Hypefindr | At the moment of a check-in, the app asks your iPhone for one precise reading, for that check-in only | Decline the request |
+| Precise Location turned off | If you have turned off Precise Location for Hypefindr, or chose Approximate on Android | iPhone: at the moment of a check-in, the app asks your iPhone for one precise reading, for that check-in only. Android: when you check in, or post, go live or place a plan where you are, the app says why precise location helps and asks Android to switch to it | Decline the request |
 
 Without "Always," you get a reminder when an event you are attending starts and another 30 minutes later, and tapping either one checks you in if you are there. If you deny location entirely, you can still browse, post and attend.
 
@@ -125,6 +125,7 @@ We do not sell location data. We do not share precise location with advertisers 
 ### 3.5 Your controls
 
 - **iPhone:** Settings → Privacy & Security → Location Services → Hypefindr.
+- **Android:** Settings → Apps → Hypefindr → Permissions → Location, where you can also turn Use precise location on or off.
 - **In the app:** Profile → Settings → Auto check-in shows whether auto check-in is on and lets you turn it off.
 - **Your content:** delete posts and events you created, or delete your account.
 
